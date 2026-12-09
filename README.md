@@ -50,5 +50,3 @@ Raft Consensus: Mekanisme pemilihan Tablet Leader dan sinkronisasi replika (Tabl
 
 
 Badge Resmi: Tersimpan pada ./assets/badge-intro-distributed-sql.png
-
-Sertifikat PDF (Opsional): (Jika mengunduh sertifikat PDF, simpan di folder assets/ dan tautkan di sini)
