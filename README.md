@@ -1,11 +1,11 @@
 # Sertifikasi
 **Portofolio Sertifikasi — Yugabyte University**
 | :---: | :--- | :--- | :---: | :---: |
-|**Nama:** Francisco G I dc Corbafo |
+**Nama:** Francisco G I dc Corbafo 
 | :---: | :--- | :--- | :---: | :---: |
-| **NIM:** 255410003|
+ **NIM:** 255410003
 | :---: | :--- | :--- | :---: | :---: |
-|**Kelas:** IF-1|
+**Kelas:** IF-1
 | :---: | :--- | :--- | :---: | :---: |
 ---
 
