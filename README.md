@@ -5,11 +5,6 @@
 | **Nama** | Francisco G I dc Corbafo |
 | **NIM** | 255410003 |
 | **Kelas** | IF-1 |
-| **Penerbit** | Yugabyte University |
-| **Kursus / Track** | Introduction to Distributed SQL |
-| **Tingkat Kualifikasi** | Practitioner — Skills |
-| **Tanggal Perolehan** | 9 Desember 2026 |
-| **Tautan Verifikasi** | https://www.credential.net/383064e2-fe06-4cc3-8ee8-dd949b4b8976#acc.kCoIJLmz |
 ---
 
 ## Daftar Sertifikasi yang Diperoleh
