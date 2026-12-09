@@ -47,6 +47,3 @@ Tablet & Sharding: Pembagian tabel secara otomatis ke dalam tablet (menggunakan 
 Raft Consensus: Mekanisme pemilihan Tablet Leader dan sinkronisasi replika (Tablet Followers) guna menjamin konsistensi data meskipun terjadi kegagalan node.
 
 <img width="400" height="400" alt="2ded7b3496ba956a9d5d220bed8a1ab9" src="https://github.com/user-attachments/assets/19fab889-acdd-4109-998b-84cd99fc96e5" />
-
-
-Badge Resmi: Tersimpan pada ./assets/badge-intro-distributed-sql.png
